@@ -1,0 +1,32 @@
+{
+  "segments": [
+    {
+      "prompt": "一张真实、超写实的手机快照：年轻东亚女性在明亮现代厨房准备家常便饭。细腻皮肤毛孔、自然瑕疵、随意低马尾，炭灰背心配粉色智能手表。室内自然光+HDR+计算虚化，轻微噪点，纪录片式抓拍，无美颜无影棚光。",
+      "image": "/absolute/path/to/image1.png",
+      "title": "超写实生活抓拍",
+      "theme": "真实抓拍 · 生活质感",
+      "voice": "这个提示词可以帮你生成一张超写实的生活感手机快照。"
+    },
+    {
+      "prompt": "第二段完整提示词原文，不要精简。",
+      "image": "/absolute/path/to/image2.png",
+      "title": "东方美学古风海报",
+      "theme": "玉兰庭院 · 古风雅韵",
+      "voice": "这个提示词可以帮你生成一张东方美学的古风海报。"
+    },
+    {
+      "prompt": "第三段完整提示词原文，不要精简。",
+      "image": "/absolute/path/to/image3.png",
+      "title": "东方电影感人像",
+      "theme": "月下回廊 · 电影氛围",
+      "voice": "这个提示词可以帮你生成一张氛围感拉满的东方电影写真。"
+    }
+  ],
+  "end_title": "你最喜欢哪一条？",
+  "end_theme": "评论区告诉我",
+  "end_voice": "你最喜欢哪一条？",
+  "output": "/absolute/path/to/renders/showcase.mp4",
+  "prompt_sec": 6.5,
+  "image_sec": 3.6,
+  "voice": "zh-CN-XiaoyiNeural"
+}
